@@ -2,6 +2,7 @@ import frappe
 from frappe.utils import get_system_timezone
 
 no_cache = 1
+base_template_path = 'templates/www/custom_dashboard.html'
 
 
 def get_context():
