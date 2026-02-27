@@ -1,0 +1,31 @@
+{
+    "frappe": {
+        "resolution": {
+            "commit_hash": null,
+            "branch": null
+        },
+        "required": [],
+        "idx": 1,
+        "version": "15.101.1"
+    },
+    "myapp": {
+        "is_repo": true,
+        "resolution": {
+            "commit_hash": "7de787cb4ee4b79de67c6efa0a72ab0a9edd9334",
+            "branch": "develop"
+        },
+        "required": [],
+        "idx": 2,
+        "version": "0.0.1"
+    },
+    "doppio": {
+        "is_repo": true,
+        "resolution": {
+            "commit_hash": "550a36d031f8f73cc92382a33795d1f28402fd34",
+            "branch": "master"
+        },
+        "required": [],
+        "idx": 3,
+        "version": "0.0.1"
+    }
+}
